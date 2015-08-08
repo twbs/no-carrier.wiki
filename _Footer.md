@@ -1,0 +1,1 @@
+NO CARRIER documentation wiki content is licensed under the [MIT License](https://github.com/twbs/no-carrier/blob/master/LICENSE.txt).
