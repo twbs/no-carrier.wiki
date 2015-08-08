@@ -13,7 +13,7 @@ You need:
 
 ### Process
 
-```
+```sh
 # Make new dir for your app and switch to it
 mkdir your-issues-closer-bot
 cd your-issues-closer-bot
