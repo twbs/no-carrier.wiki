@@ -46,6 +46,7 @@ heroku config:set GITHUB_USERNAME=username GITHUB_PASSWORD=password
 echo 'java -jar no-carrier.jar username/repository "awaiting reply" 14' > cron.daily.sh
 chmod +x ./cron.daily.sh
 # Add them all to git, push to Heroku and pray!
+git add .
 git commit -m 'Please work'
 git push heroku master
 # Check your cron script (it should print some data)
